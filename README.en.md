@@ -4,7 +4,7 @@ A small Windows tool that batch-converts local HTML files to PDF. One 55 KB exe,
 
 [中文](README.md) | **English** | [日本語](README.ja.md) | [한국어](README.ko.md)
 
-![Version](https://img.shields.io/badge/version-1.1.2-blue)
+![Version](https://img.shields.io/badge/version-1.1.3-blue)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows%207%20%7C%2010%20%7C%2011-lightgrey)
 ![.NET](https://img.shields.io/badge/.NET%20Framework-4.0%2B-purple)
@@ -162,6 +162,7 @@ C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /target:winexe /platform
 
 | Version | Changes |
 |---|---|
+| 1.1.3 | The language selector is labelled in all four languages (语言/Language/言語/언어) so it can be found whatever the UI language; layout adjusted so nothing gets squeezed at the minimum window size |
 | 1.1.2 | Adds HTML2PDF.log next to the exe with the full command line, browser exit code, timing and the browser's own error output; a browser that quits within a second gets its own message |
 | 1.1.1 | Clear failure reasons (browser log, read-only output folder, over-long path); PDFs are written to a temp file first and moved into place; one automatic retry with minimal flags |
 | 1.1.0 | UI in Chinese / English / Japanese / Korean; version number shown in the title bar |

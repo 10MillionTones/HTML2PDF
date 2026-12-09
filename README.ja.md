@@ -4,7 +4,7 @@
 
 [中文](README.md) | [English](README.en.md) | **日本語** | [한국어](README.ko.md)
 
-![Version](https://img.shields.io/badge/version-1.1.2-blue)
+![Version](https://img.shields.io/badge/version-1.1.3-blue)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows%207%20%7C%2010%20%7C%2011-lightgrey)
 ![.NET](https://img.shields.io/badge/.NET%20Framework-4.0%2B-purple)
@@ -162,6 +162,7 @@ C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /target:winexe /platform
 
 | バージョン | 内容 |
 |---|---|
+| 1.1.3 | 右上の言語選択を 4 言語併記（语言/Language/言語/언어）に変更。どの表示言語でも見つけやすく、ウィンドウを最小にしても他の部品を圧迫しないよう調整 |
 | 1.1.2 | exe の隣に HTML2PDF.log を出力。コマンドライン全体、ブラウザの終了コード、所要時間、ブラウザ自身のエラーを記録。起動から 1 秒以内に終了した場合は専用のメッセージを表示 |
 | 1.1.1 | 失敗時に具体的な原因を表示（ブラウザのログ、書き込み不可のフォルダ、パスの長さ）。一旦一時ファイルに出力してから移動し、失敗時は最小構成の引数で 1 回だけ再試行 |
 | 1.1.0 | 画面を中国語・英語・日本語・韓国語に対応。タイトルバーにバージョン番号を表示 |

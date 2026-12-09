@@ -19,15 +19,15 @@ using Microsoft.Win32;
 [assembly: AssemblyProduct("HTML2PDF")]
 [assembly: AssemblyCompany("10MillionTones")]
 [assembly: AssemblyCopyright("Copyright (c) 2026 10MillionTones")]
-[assembly: AssemblyVersion("1.1.2.0")]
-[assembly: AssemblyFileVersion("1.1.2.0")]
+[assembly: AssemblyVersion("1.1.3.0")]
+[assembly: AssemblyFileVersion("1.1.3.0")]
 
 namespace Html2Pdf
 {
     // 版本号与界面语言。改版本时同时改 AssemblyVersion / AssemblyFileVersion / README。
     internal static class L
     {
-        public const string Version = "1.1.2";
+        public const string Version = "1.1.3";
         public const string RegPath = @"Software\10MillionTones\HTML2PDF";
 
         // 0 中文，1 English，2 日本語，3 한국어
@@ -179,7 +179,7 @@ namespace Html2Pdf
         {
             StartPosition = FormStartPosition.CenterScreen;
             ClientSize = new Size(1000, 730);
-            MinimumSize = new Size(880, 640);
+            MinimumSize = new Size(960, 640);
             Font = new Font("Microsoft YaHei", 9F);
             AllowDrop = true;
             try { Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath); }
@@ -278,9 +278,10 @@ namespace Html2Pdf
             // 1. 工具栏（左：文件操作，右：语言切换）
             TableLayoutPanel tTop = new TableLayoutPanel();
             tTop.Dock = DockStyle.Fill;
-            tTop.ColumnCount = 2;
+            tTop.ColumnCount = 3;
             tTop.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F));
-            tTop.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 200F));
+            tTop.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
+            tTop.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 118F));
             tTop.RowCount = 1;
             tTop.Margin = new Padding(0, 0, 0, 4);
             root.Controls.Add(tTop, 0, 0);
@@ -300,15 +301,9 @@ namespace Html2Pdf
             _lblHint.Margin = new Padding(8, 8, 0, 0);
             toolbar.Controls.Add(_lblHint);
 
-            FlowLayoutPanel langFlow = new FlowLayoutPanel();
-            langFlow.Dock = DockStyle.Fill;
-            langFlow.WrapContents = false;
-            langFlow.Margin = new Padding(0);
-            tTop.Controls.Add(langFlow, 1, 0);
-
             _lblLang.AutoSize = true;
-            _lblLang.Margin = new Padding(0, 8, 4, 0);
-            langFlow.Controls.Add(_lblLang);
+            _lblLang.Margin = new Padding(0, 9, 4, 0);
+            tTop.Controls.Add(_lblLang, 1, 0);
 
             _cboLang.DropDownStyle = ComboBoxStyle.DropDownList;
             _cboLang.Width = 118;
@@ -316,7 +311,7 @@ namespace Html2Pdf
             _cboLang.Items.AddRange(new object[] { "中文", "English", "日本語", "한국어" });
             _cboLang.SelectedIndex = L.Lang;
             _cboLang.SelectedIndexChanged += LangChanged;
-            langFlow.Controls.Add(_cboLang);
+            tTop.Controls.Add(_cboLang, 2, 0);
 
             // 2. 浏览器
             TableLayoutPanel tBrowser = new TableLayoutPanel();
@@ -522,7 +517,7 @@ namespace Html2Pdf
             _btnClear.Text = L.T("清空", "Clear", "クリア", "비우기");
             _lblHint.Text = L.T("（可拖拽文件或文件夹到此处）", "(drag files or folders here)",
                 "（ファイルやフォルダをここにドラッグ）", "(파일이나 폴더를 여기로 끌어오세요)");
-            _lblLang.Text = L.T("语言", "Language", "言語", "언어");
+            _lblLang.Text = "语言/Language/言語/언어";
 
             _lblBrowser.Text = L.T("打印引擎：", "Print engine:", "印刷エンジン：", "인쇄 엔진:");
             _btnPick.Text = L.T("选择...", "Select...", "選択...", "선택...");

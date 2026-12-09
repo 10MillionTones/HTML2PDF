@@ -4,7 +4,7 @@
 
 **中文** | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 
-![Version](https://img.shields.io/badge/version-1.1.2-blue)
+![Version](https://img.shields.io/badge/version-1.1.3-blue)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows%207%20%7C%2010%20%7C%2011-lightgrey)
 ![.NET](https://img.shields.io/badge/.NET%20Framework-4.0%2B-purple)
@@ -162,6 +162,7 @@ C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /target:winexe /platform
 
 | 版本 | 内容 |
 |---|---|
+| 1.1.3 | 右上角语言选择改成四种语言同时标注（语言/Language/言語/언어），任何界面语言下都能找到；窗口缩到最小时不再挤压其他控件 |
 | 1.1.2 | 新增 HTML2PDF.log 排障日志，记录完整命令行、浏览器退出码、耗时和浏览器原始错误；浏览器 1 秒内异常退出会单独提示 |
 | 1.1.1 | 转换失败时给出具体原因（浏览器日志、目录不可写、路径过长）；先输出到临时文件再移动，避免目标目录权限问题；失败自动换最小参数重试一次 |
 | 1.1.0 | 界面支持中文 / 英文 / 日文 / 韩文切换；标题栏和界面显示版本号 |

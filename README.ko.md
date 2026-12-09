@@ -4,7 +4,7 @@
 
 [中文](README.md) | [English](README.en.md) | [日本語](README.ja.md) | **한국어**
 
-![Version](https://img.shields.io/badge/version-1.1.2-blue)
+![Version](https://img.shields.io/badge/version-1.1.3-blue)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows%207%20%7C%2010%20%7C%2011-lightgrey)
 ![.NET](https://img.shields.io/badge/.NET%20Framework-4.0%2B-purple)
@@ -162,6 +162,7 @@ C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /target:winexe /platform
 
 | 버전 | 내용 |
 |---|---|
+| 1.1.3 | 오른쪽 위 언어 선택에 네 언어를 함께 표시(语言/Language/言語/언어). 어떤 표시 언어에서도 찾기 쉽고, 창을 최소로 줄여도 다른 요소를 밀어내지 않도록 조정 |
 | 1.1.2 | exe 옆에 HTML2PDF.log 생성. 전체 명령줄, 브라우저 종료 코드, 소요 시간, 브라우저 자체 오류를 기록. 시작 1초 안에 종료되면 별도 안내 표시 |
 | 1.1.1 | 실패 시 구체적인 원인 표시(브라우저 로그, 쓰기 불가 폴더, 경로 길이). 임시 파일에 먼저 출력한 뒤 이동하고, 실패하면 최소 옵션으로 한 번 재시도 |
 | 1.1.0 | 화면을 중국어·영어·일본어·한국어로 지원. 제목 표시줄에 버전 번호 표시 |
